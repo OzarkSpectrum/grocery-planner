@@ -1,5 +1,5 @@
 {
- "version": 9,
+ "version": 10,
  "updated": "2026-11-16",
  "items": [
   {
@@ -1346,7 +1346,15 @@
   }
  ],
  "ads": {
-  "updated": null,
-  "items": []
+  "updated": "2026-12-02",
+  "items": [
+   {
+    "store": "aldi",
+    "label": "73/27 Ground Beef Chub, 5 lb for $13.95",
+    "price": 2.79,
+    "itemId": "beef",
+    "until": "2026-12-08"
+   }
+  ]
  }
 }
